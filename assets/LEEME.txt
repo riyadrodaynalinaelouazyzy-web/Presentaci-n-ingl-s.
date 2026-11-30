@@ -1,0 +1,2 @@
+Coloca aquí el vídeo del avión con el nombre exacto: avion-mapa.mp4
+Si no existe, la web muestra un avión animado de respaldo y pasa sola al mapa.
